@@ -1,0 +1,88 @@
+/* 
+https://www.figma.com/design/jxk4as1Stgs24l0ohYfEyi/Top-16-Websites-of-2024---Awwwards--Community---Copy-?node-id=0-1&p=f&t=HjpEhm5jJ3ZDm3Ge-0  
+
+*/
+@import "tailwindcss";
+
+/* Inter */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+/* Covered By Your Grace */
+@import url("https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap");
+
+.heading1 {
+  font-family: "Inter", sans-serif;
+  @apply font-bold sm:text-[82px] text-[42px] sm:leading-[96px] leading-[46px] tracking-normal text-[#2E2F35];
+}
+
+.heading2 {
+  font-family: "Covered By Your Grace", cursive;
+  @apply font-normal sm:text-[80px] text-[40px] sm:leading-[70px] leading-[40px] tracking-[-2px] text-[#009387];
+}
+
+.heading3 {
+  font-family: "Inter", sans-serif;
+  @apply font-bold sm:text-[63px] text-[32px] sm:leading-[70px] leading-[38px] tracking-[-2px] text-[#2E2F35];
+}
+
+.heading4 {
+  font-family: "Inter", sans-serif;
+  @apply font-bold sm:text-[36px] text-[24px] sm:leading-[44px] leading-[28px] tracking-[-0.5px] text-[#2E2F35];
+}
+
+.heading5 {
+  font-family: "Inter", sans-serif;
+  @apply font-bold sm:text-[34px] text-[22px] sm:leading-[40px] leading-[28px] tracking-[-1px] text-[#2E2F35];
+}
+
+.heading6 {
+  font-family: "Inter", sans-serif;
+  @apply font-bold sm:text-[28px] text-[20px] sm:leading-[36px] leading-[28px] tracking-normal text-[#2E2F35];
+}
+
+.heading7 {
+  font-family: "Inter", sans-serif;
+  @apply font-medium sm:text-[20px] text-[18px] sm:leading-[34px] leading-[26px] tracking-normal text-[#58595D];
+}
+
+.heading8 {
+  font-family: "Inter", sans-serif;
+  @apply font-medium sm:text-[16px] text-[14px] sm:leading-[30px] leading-[22px] tracking-normal text-[#2E2F35];
+}
+
+.heading9 {
+  font-family: "Inter", sans-serif;
+  @apply font-bold text-[14px] sm:leading-[22px] leading-[20px] tracking-normal text-[#58595D];
+}
+
+/* Button */
+
+.heading10 {
+  font-family: "Inter", sans-serif;
+  @apply font-medium text-[14px] sm:leading-[20px] leading-[18px] tracking-normal text-white;
+}
+
+.slider-track {
+  display: flex;
+  gap: 12px;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+
+.box {
+  width: 300px;
+  height: 200px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes scroll {
+  from {
+    transform: translatex(0);
+  }
+  to {
+    transform: translatex(-50%);
+  }
+}
